@@ -81,8 +81,7 @@ analytics:
 author:
   name             : "Brad Hackinen"
   avatar           : "profile.png"
-  bio              : "Assistant Professor at <a style='color: black;' href='https://www.ivey.uwo.ca/'>Ivey Business School</a>.
-                      Researching corporate lobbying and political influence."
+  bio              : "Economist interested in regulatory policymaking, causal inference, and text analysis."
   location         : # "Vancouver, BC"
   employer         :
   googlescholar    :
