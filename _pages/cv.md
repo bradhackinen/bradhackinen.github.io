@@ -6,11 +6,8 @@ redirect_from:
   - /resume
 ---
 
-[[pdf](https://bradhackinen.ca/files/BradHackinen_CV_2024-11.pdf)]
+[[pdf](https://bradhackinen.ca/files/BradHackinen_CV_2026-7.pdf)]
 
 ## Contact
 
-Office 3303 Richard Ivey Building\
-1255 Western Road\
-London, Ontario, Canada\
-N6G 0N1
+I can be reached at [bradhackinen@gmail.com](mailto:bradhackinen@gmail.com)
