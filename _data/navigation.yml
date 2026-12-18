@@ -3,11 +3,11 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Software"
+    url: /software/
+
   - title: "Teaching"
     url: /teaching/
 
   - title: "CV"
     url: /cv/
-
-  - title: "Software"
-    url: /software/
