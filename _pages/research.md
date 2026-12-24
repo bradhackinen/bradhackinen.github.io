@@ -9,9 +9,8 @@ redirect_from:
 
 ## Working papers
 
-**Hard Facts or Cheap Talk? Strategic Communication and Policy Change in Regulatory Rulemaking**\
+**[Hard Facts or Cheap Talk? Strategic Communication and Policy Change in Regulatory Rulemaking](https://bradhackinen.ca/files/HCTT_Dec24_2026.pdf)**\
 (with Giuseppe Carenini, Jean Tirole, and Francesco Trebbi)\
-*Working paper, 2026. Link coming soon.*
 
 *Abstract:* This paper presents a theory and an empirical investigation of strategic communication between stakeholders and policymakers in rulemaking, the process through which government agencies make regulations. It highlights the different empirical implications of models based on hard (verifiable) and soft (cheap talk) information in shaping agency policy. Using thousands of rules and millions of pages of public comments directed at U.S. federal regulatory agencies, we show that theories based on purely hard or purely soft information fail to match key moments in the data. Hybrid theories, based on combinations of hard and soft information, show promise.
 
